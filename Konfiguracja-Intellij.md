@@ -41,8 +41,12 @@ Ustawienia = File -> Settings lub Ctrl + Alt + S
     * Board -> Wybieramy nazwa_grupy
     * List -> All
     * Zakładka -> Commit message -> Add -> nazwa_grupy-{number} {summary}
+6. Nowe zadanie z Trello
+    1.  `tools -> task&context -> open task` i wybieramy nasze zadanie, wtedy intellij automatycznie tworzy nam gałąź, listę zmian i przełącza, dodatkowo każdy commit nazwie będzie zawierał w podsumowaniu wcześniej zdefiniowaną wiadomość (oczywiście jeżeli commitujemy narzędziami intellij, a nie konsolą gita)
+
+
 ***
-### Skróty klawiczowe
+### Skróty klawiszowe
 [Polecam zapoznać się ze skrótami klawiszowymi z tego linku](https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf)
 
 Najczęściej używane
